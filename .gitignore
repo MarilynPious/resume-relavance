@@ -11,3 +11,9 @@ resume-project/venv/
 venv/
 */venv/
 resume-project/frontend/venv/
+venv/
+*/venv/
+resume-project/frontend/venv/
+resume-project/backend/venv/
+__pycache__/
+*.pyc
