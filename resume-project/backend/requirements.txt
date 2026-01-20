@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic==1.11.1  # optional for migrations
+pydantic
+python-multipart
+PyMuPDF
+docx2txt
+sentence-transformers
+rapidfuzz
+numpy
+tqdm
+
