@@ -5,3 +5,6 @@ __pycache__/
 .env
 resume-project/venv/
 venv/
+venv/
+*/venv/
+resume-project/venv/
